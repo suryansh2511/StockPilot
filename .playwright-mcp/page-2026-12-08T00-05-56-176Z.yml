@@ -1,0 +1,19 @@
+- main [ref=f12e3]:
+  - generic [ref=f12e4]:
+    - link "S stockpilot" [ref=f12e5] [cursor=pointer]:
+      - /url: /
+      - generic [ref=f12e6]: S
+      - generic [ref=f12e7]: stockpilot
+    - link "Edit investor profile" [ref=f12e8] [cursor=pointer]:
+      - /url: /onboarding
+  - generic [ref=f12e9]:
+    - link "Dashboard" [ref=f12e10] [cursor=pointer]:
+      - /url: /
+    - generic [ref=f12e13]:
+      - generic [ref=f12e14]:
+        - text: YOUR PERSONALIZED WATCHLIST
+        - heading "Built for your next move." [level=1] [ref=f12e15]
+        - paragraph [ref=f12e16]: Explore a diversified starting point based on your investor profile.
+      - generic [ref=f12e17]: For learning, not advice
+    - generic "Loading recommendations" [ref=f12e20]
+    - generic [ref=f12e23]: StockPilot provides educational insights only and is not financial advice. Investing involves risk, including possible loss of principal.

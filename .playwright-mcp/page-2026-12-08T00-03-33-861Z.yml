@@ -1,0 +1,115 @@
+- generic [ref=f7e3]:
+  - complementary [ref=f7e4]:
+    - link "StockPilot home" [ref=f7e5] [cursor=pointer]:
+      - /url: /
+      - generic [ref=f7e6]: S
+      - generic [ref=f7e7]: stockpilot
+    - generic [ref=f7e8]: WORKSPACE
+    - navigation "Main navigation" [ref=f7e9]:
+      - link "Overview" [ref=f7e10] [cursor=pointer]:
+        - /url: "#"
+      - link "Recommendations" [ref=f7e16] [cursor=pointer]:
+        - /url: /recommendations
+      - link "Portfolio 3" [ref=f7e20] [cursor=pointer]:
+        - /url: /portfolio
+        - text: Portfolio
+        - generic [ref=f7e24]: "3"
+      - link "Alerts" [ref=f7e25] [cursor=pointer]:
+        - /url: /alerts
+      - link "Investor profile" [ref=f7e29] [cursor=pointer]:
+        - /url: /onboarding
+    - generic [ref=f7e33]:
+      - link "Settings" [ref=f7e34] [cursor=pointer]:
+        - /url: /settings
+      - link "Help center" [ref=f7e38] [cursor=pointer]:
+        - /url: "#"
+      - generic [ref=f7e42]:
+        - generic [ref=f7e43]: JD
+        - generic [ref=f7e44]:
+          - strong [ref=f7e45]: Jordan Davis
+          - generic [ref=f7e46]: Personal account
+  - main [ref=f7e49]:
+    - generic [ref=f7e50]:
+      - generic [ref=f7e51]: Overview / Dashboard
+      - generic [ref=f7e52]:
+        - button "Search" [ref=f7e53] [cursor=pointer]:
+          - generic [ref=f7e57]: Search anything
+          - generic [ref=f7e58]: ⌘ K
+        - link "Notifications" [ref=f7e59] [cursor=pointer]:
+          - /url: /alerts
+        - generic [ref=f7e63]: JD
+    - generic [ref=f7e64]:
+      - generic [ref=f7e65]:
+        - generic [ref=f7e66]:
+          - paragraph [ref=f7e67]: MONDAY, DECEMBER 7, 2026
+          - heading "Your money, in motion." [level=1] [ref=f7e68]
+          - paragraph [ref=f7e69]: A clear view of your investments, all in one place.
+        - button "Last 6 months" [ref=f7e70] [cursor=pointer]
+      - region "Portfolio summary" [ref=f7e73]:
+        - article [ref=f7e74]:
+          - generic [ref=f7e75]:
+            - text: Total portfolio value
+            - generic "Total current market value" [ref=f7e76]: i
+          - generic [ref=f7e77]: $180.30
+          - generic [ref=f7e78]:
+            - generic [ref=f7e79]: 1 invested position
+            - link "View portfolio →" [ref=f7e80] [cursor=pointer]:
+              - /url: /portfolio
+        - article [ref=f7e81]:
+          - generic [ref=f7e82]:
+            - text: Today’s return
+            - generic [ref=f7e83]: ↘
+          - generic [ref=f7e84]: −$0.08
+          - generic [ref=f7e85]:
+            - generic [ref=f7e86]: ↓ 0.04%
+            - generic [ref=f7e87]: since prior close
+        - article [ref=f7e88]:
+          - generic [ref=f7e89]:
+            - text: Total gain / loss
+            - generic [ref=f7e90]: ⌁
+          - generic [ref=f7e91]: −$199.70
+          - generic [ref=f7e92]:
+            - generic [ref=f7e93]: ↓ 52.55%
+            - generic [ref=f7e94]: all time
+          - generic [ref=f7e95]: Unrealized gain / loss
+      - generic [ref=f7e96]:
+        - article [ref=f7e97]:
+          - generic [ref=f7e98]:
+            - generic [ref=f7e99]:
+              - heading "Portfolio performance" [level=2] [ref=f7e100]
+              - paragraph [ref=f7e101]: Track how your investments are doing
+            - button "Portfolio" [ref=f7e102] [cursor=pointer]
+          - region "VOO performance chart" [ref=f7e105]:
+            - generic [ref=f7e106]:
+              - generic [ref=f7e107]:
+                - text: PRICE PERFORMANCE
+                - generic "Loading return" [ref=f7e109]
+              - group "VOO chart range" [ref=f7e110]:
+                - button "1W" [ref=f7e111] [cursor=pointer]
+                - button "1M" [ref=f7e112] [cursor=pointer]
+                - button "6M" [pressed] [ref=f7e113] [cursor=pointer]
+                - button "1Y" [ref=f7e114] [cursor=pointer]
+                - button "5Y" [ref=f7e115] [cursor=pointer]
+            - generic "Loading price chart" [ref=f7e117]
+            - generic [ref=f7e118]:
+              - generic [ref=f7e119]: Daily close · data source may be mock
+              - button "Compare S&P 500" [ref=f7e120] [cursor=pointer]: Compare S&P 500 +
+        - article [ref=f7e121]:
+          - generic [ref=f7e122]:
+            - generic [ref=f7e123]:
+              - heading "Allocation" [level=2] [ref=f7e124]
+              - paragraph [ref=f7e125]: How your portfolio is balanced
+            - button "Allocation options" [ref=f7e126] [cursor=pointer]: ···
+          - generic [ref=f7e129]:
+            - strong [ref=f7e130]: $180.30
+            - generic [ref=f7e131]: total value
+          - generic [ref=f7e133]:
+            - generic [ref=f7e135]: AAPL
+            - strong [ref=f7e136]: 100%
+      - generic [ref=f7e138]:
+        - generic [ref=f7e139]:
+          - heading "Your recommendations" [level=2] [ref=f7e140]
+          - paragraph [ref=f7e141]: A quick look at allocations from your investor profile
+        - link "View all →" [ref=f7e142] [cursor=pointer]:
+          - /url: /recommendations
+      - generic [ref=f7e143]: StockPilot provides educational insights only and is not financial advice. Investing involves risk, including possible loss of principal.

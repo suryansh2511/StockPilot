@@ -1,0 +1,189 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - complementary [ref=e4]:
+      - link "StockPilot home" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e6]: S
+        - generic [ref=e7]: stockpilot
+      - generic [ref=e8]: WORKSPACE
+      - navigation "Main navigation" [ref=e9]:
+        - link "Overview" [ref=e10] [cursor=pointer]:
+          - /url: "#"
+        - link "Recommendations" [ref=e16] [cursor=pointer]:
+          - /url: /recommendations
+        - link "Portfolio 3" [ref=e20] [cursor=pointer]:
+          - /url: /portfolio
+          - text: Portfolio
+          - generic [ref=e24]: "3"
+        - link "Alerts" [ref=e25] [cursor=pointer]:
+          - /url: /alerts
+        - link "Investor profile" [ref=e29] [cursor=pointer]:
+          - /url: /onboarding
+      - generic [ref=e33]:
+        - link "Settings" [ref=e34] [cursor=pointer]:
+          - /url: /settings
+        - link "Help center" [ref=e38] [cursor=pointer]:
+          - /url: "#"
+        - generic [ref=e42]:
+          - generic [ref=e43]: JD
+          - generic [ref=e44]:
+            - strong [ref=e45]: Jordan Davis
+            - generic [ref=e46]: Personal account
+    - main [ref=e49]:
+      - generic [ref=e50]:
+        - generic [ref=e51]: Overview / Dashboard
+        - generic [ref=e52]:
+          - button "Search" [ref=e53] [cursor=pointer]:
+            - generic [ref=e57]: Search anything
+            - generic [ref=e58]: ⌘ K
+          - link "Notifications" [ref=e59] [cursor=pointer]:
+            - /url: /alerts
+          - generic [ref=e63]: JD
+      - generic [ref=e64]:
+        - generic [ref=e65]:
+          - generic [ref=e66]:
+            - paragraph [ref=e67]: MONDAY, JUNE 23, 2025
+            - heading "Your money, in motion." [level=1] [ref=e68]
+            - paragraph [ref=e69]: A clear view of your investments, all in one place.
+          - button "Last 6 months" [ref=e70] [cursor=pointer]
+        - region "Portfolio summary" [ref=e73]:
+          - article [ref=e74]:
+            - generic [ref=e75]:
+              - text: Total portfolio value
+              - generic "Total current market value" [ref=e76]: i
+            - generic [ref=e77]: $24,680.50
+            - generic [ref=e78]:
+              - generic [ref=e79]: ↑ 8.42%
+              - generic [ref=e80]: vs. last month
+          - article [ref=e84]:
+            - generic [ref=e85]:
+              - text: Today’s return
+              - generic [ref=e86]: ↗
+            - generic [ref=e87]: +$318.42
+            - generic [ref=e88]:
+              - generic [ref=e89]: ↑ 1.31%
+              - generic [ref=e90]: since market open
+          - article [ref=e106]:
+            - generic [ref=e107]:
+              - text: Total gain / loss
+              - generic [ref=e108]: ⌁
+            - generic [ref=e109]: +$1,924.18
+            - generic [ref=e110]:
+              - generic [ref=e111]: ↑ 8.46%
+              - generic [ref=e112]: all time
+            - generic [ref=e113]: Your portfolio is performing well
+        - generic [ref=e114]:
+          - article [ref=e115]:
+            - generic [ref=e116]:
+              - generic [ref=e117]:
+                - heading "Portfolio performance" [level=2] [ref=e118]
+                - paragraph [ref=e119]: Track how your investments are doing
+              - button "Portfolio" [ref=e120] [cursor=pointer]
+            - region "VOO performance chart" [ref=e123]:
+              - generic [ref=e124]:
+                - generic [ref=e125]:
+                  - text: PRICE PERFORMANCE
+                  - generic [ref=e126]:
+                    - generic [ref=e127]: ↑ 1.67%
+                    - generic [ref=e128]: in 6M
+                - group "VOO chart range" [ref=e129]:
+                  - button "1W" [ref=e130] [cursor=pointer]
+                  - button "1M" [ref=e131] [cursor=pointer]
+                  - button "6M" [pressed] [ref=e132] [cursor=pointer]
+                  - button "1Y" [ref=e133] [cursor=pointer]
+                  - button "5Y" [ref=e134] [cursor=pointer]
+              - img [ref=e138]:
+                - generic [ref=e142]:
+                  - generic [ref=e143]: 2026-07-06
+                  - generic [ref=e145]: 2026-08-05
+                  - generic [ref=e147]: 2026-09-04
+                  - generic [ref=e149]: 2026-10-06
+                  - generic [ref=e151]: 2026-11-05
+                  - generic [ref=e153]: 2026-12-07
+                - generic [ref=e156]:
+                  - generic [ref=e157]: $294
+                  - generic [ref=e159]: $300
+                  - generic [ref=e161]: $306
+                  - generic [ref=e163]: $312
+                  - generic [ref=e165]: $318
+              - generic [ref=e173]:
+                - generic [ref=e174]: Daily close · data source may be mock
+                - button "Compare S&P 500" [ref=e175] [cursor=pointer]: Compare S&P 500 +
+          - article [ref=e176]:
+            - generic [ref=e177]:
+              - generic [ref=e178]:
+                - heading "Allocation" [level=2] [ref=e179]
+                - paragraph [ref=e180]: How your portfolio is balanced
+              - button "Allocation options" [ref=e181] [cursor=pointer]: ···
+            - generic [ref=e184]:
+              - strong [ref=e185]: $24.7k
+              - generic [ref=e186]: total value
+            - generic [ref=e187]:
+              - generic [ref=e188]:
+                - generic [ref=e190]: ETFs
+                - strong [ref=e191]: 42%
+              - generic [ref=e192]:
+                - generic [ref=e194]: Technology
+                - strong [ref=e195]: 31%
+              - generic [ref=e196]:
+                - generic [ref=e198]: Healthcare
+                - strong [ref=e199]: 16%
+              - generic [ref=e200]:
+                - generic [ref=e202]: Other
+                - strong [ref=e203]: 11%
+        - generic [ref=e204]:
+          - generic [ref=e205]:
+            - generic [ref=e206]:
+              - heading "Your watchlist" [level=2] [ref=e207]
+              - paragraph [ref=e208]: Keep an eye on the stocks that matter to you
+            - button "View all →" [ref=e209] [cursor=pointer]
+          - table [ref=e211]:
+            - rowgroup [ref=e212]:
+              - row [ref=e213]:
+                - columnheader "ASSET" [ref=e214]
+                - columnheader "PRICE" [ref=e215]
+                - columnheader "CHANGE" [ref=e216]
+                - columnheader "PERFORMANCE" [ref=e217]
+                - columnheader [ref=e218]
+            - rowgroup [ref=e219]:
+              - row [ref=e220]:
+                - cell "A AAPL Apple Inc." [ref=e221]:
+                  - generic [ref=e222]:
+                    - generic [ref=e223]: A
+                    - generic [ref=e224]:
+                      - strong [ref=e225]: AAPL
+                      - generic [ref=e226]: Apple Inc.
+                - cell "$213.07" [ref=e227]
+                - cell "↑ +1.28%" [ref=e228]
+                - cell [ref=e230]:
+                  - img "AAPL recent price trend" [ref=e231]
+                - cell [ref=e233]:
+                  - button "More options for AAPL" [ref=e234] [cursor=pointer]: ···
+              - row [ref=e235]:
+                - cell "N NVDA NVIDIA Corporation" [ref=e236]:
+                  - generic [ref=e237]:
+                    - generic [ref=e238]: "N"
+                    - generic [ref=e239]:
+                      - strong [ref=e240]: NVDA
+                      - generic [ref=e241]: NVIDIA Corporation
+                - cell "$142.62" [ref=e242]
+                - cell "↑ +3.64%" [ref=e243]
+                - cell [ref=e245]:
+                  - img "NVDA recent price trend" [ref=e246]
+                - cell [ref=e248]:
+                  - button "More options for NVDA" [ref=e249] [cursor=pointer]: ···
+              - row [ref=e250]:
+                - cell "M MSFT Microsoft Corporation" [ref=e251]:
+                  - generic [ref=e252]:
+                    - generic [ref=e253]: M
+                    - generic [ref=e254]:
+                      - strong [ref=e255]: MSFT
+                      - generic [ref=e256]: Microsoft Corporation
+                - cell "$478.04" [ref=e257]
+                - cell "↓ -0.42%" [ref=e258]
+                - cell [ref=e260]:
+                  - img "MSFT recent price trend" [ref=e261]
+                - cell [ref=e263]:
+                  - button "More options for MSFT" [ref=e264] [cursor=pointer]: ···
+        - generic [ref=e265]: StockPilot provides educational insights only and is not financial advice. Investing involves risk, including possible loss of principal.
+  - generic [aria-hidden] [ref=e266]: $294
